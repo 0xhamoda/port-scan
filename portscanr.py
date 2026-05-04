@@ -35,7 +35,7 @@ if len(sys.argv) ==1:
 	IP = input("Enter The IP Taiget : ")
 	print(font)
 	print("[*] Starting Scan The Targit")
-	print("[*] The IP Of Targit Is ",IP)
+	print("[*] The IP Of Target Is ",IP)
 	print(font)
 	for PORT in range(1,65535):
 		scan(IP,PORT)
@@ -45,7 +45,7 @@ elif len(sys.argv) ==2:
 	IP = sys.argv[1]
 	print(font)
 	print("[*] Starting scan the target")
-	print("[*] The ip Targit is " + Fore.GREEN + IP)
+	print("[*] The ip Target is " + Fore.GREEN + IP)
 	print(font)
 	for PORT in range(1,65535):
 		scan(IP,PORT)
